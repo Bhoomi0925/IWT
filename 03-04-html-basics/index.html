@@ -1,21 +1,110 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Personal Profile</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My name is BHOOMI</title>
+  <style>
+    img {
+      width: 120px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 2px solid #333;
+      display: block;
+      float: right;
+      margin: 10px 0 10px 20px;
+    }
+    /* Flex wrapper for Skills, Projects, and Hobbies layout */
+    .three-column-section {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 20px;
+    }
+    .three-column-section > div {
+      flex: 1;
+    }
+    /* Flex wrapper for Contact Info and Social Links layout */
+    .two-column-section {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 40px;
+    }
+    .two-column-section > div {
+      flex: 1;
+    }
+  </style>
 </head>
 <body>
-    <!-- Main heading of my profile -->
-    <h1>My Personal Profile</h1>
-    <h2>About Me</h2>
-    <p>Hello! My name is Alex. I am a computer science student.</p>
-    <p>I enjoy <strong>learning web development</strong> and <em>solving problems</em>.</p>
-    <p>This is <u>underlined text</u> and this is <mark>highlighted text</mark>.</p>
-    <p>Water formula: H<sub>2</sub>O. Square: 5<sup>2</sup>.</p>
-    <hr>
-    <h2>My Interests</h2>
-    <p>Reading, music and coding.</p>
-    <a href="https://developer.mozilla.org/" target="_blank" rel="noopener">Learn HTML on MDN</a>
+  <img src="/Users/bhoomi/Library/Mobile Documents/com~apple~Pages/Documents/ U u.  /bhoomi.jpg" alt="Bhoomi" />
+  <h1 style="text-align: center; color: blue;">Bhoomi</h1>
+  <p>My name is Bhoomi. I am a web developer and designer. I love creating beautiful, accessible, and user-friendly websites. I enjoy bridging the gap between clean engineering and aesthetic UI/UX design.</p>
+  <hr>
+  <h2 style="color: green;">About me</h2>
+  <p>I am an ambitious fresher in the field of web development, currently building my foundation in computer science and full-stack engineering frameworks. I have a strong passion for learning new modern tech stacks, writing efficient code, and continuously improving my practical development capabilities. I possess robust core knowledge of frontend technologies like HTML5, CSS3, modern JavaScript syntax, alongside backend logic concepts in Java.</p>
+  <hr>
+  <!-- Three-column layout: Skills (Left), Projects (Center), Hobbies (Right) -->
+  <div class="three-column-section">
+    <div>
+      <h3 style="color: purple; margin: 0 0 10px;">My Skills</h3>
+      <ul style="margin: 0; padding-left: 20px;">
+        <li>HTML5 &amp; CSS3</li>
+        <li>JavaScript (ES6+)</li>
+        <li>Responsive Web Design</li>
+        <li>Java Programming</li>
+        <li>Git &amp; Version Control</li>
+        <li>UI Design Basics</li>
+      </ul>
+    </div>
+    <div>
+      <h3 style="color: #008080; margin: 0 0 10px;">My Projects</h3>
+      <ul style="margin: 0; padding-left: 20px;">
+        <li><strong>Personal Portfolio Website:</strong> Built using clean semantics, responsive CSS layouts, and modern typography principles.</li>
+        <li><strong>Interactive Landing Page:</strong> Designed a dynamic marketing page featuring custom interactions and smooth scroll features.</li>
+        <li><strong>Basic Calculator App:</strong> Developed a functional web calculator utilizing core JavaScript logic processing arrays.</li>
+      </ul>
+    </div>
+    <div>
+      <h3 style="color: orange; margin: 0 0 10px;">My Hobbies</h3>
+      <ul style="margin: 0; padding-left: 20px;">
+        <li>Reading books</li>
+        <li>Listening to music</li>
+        <li>Travelling</li>
+        <li>Learning new technologies</li>
+        <li>Exploring open source forums</li>
+        <li>UI sketching</li>
+      </ul>
+    </div>
+  </div>
+  <hr>
+  <h4 style="color: navy;">Certifications &amp; Achievements</h4>
+  <ul>
+    <li>Completed Web Development Bootcamp Foundation Course</li>
+    <li>Active Member of Chitkara University Computer Science Technical Society</li>
+    <li>Participated in college-level programming hackathons and UI layout challenges</li>
+  </ul>
+  <hr>
+  <h4 style="color: rgb(215, 120, 180);">My Education</h4>
+  <p><strong>Bachelor of Technology (B.Tech) in Computer Science &amp; Engineering</strong><br>
+  Chitkara University, Punjab (Pursuing) | Gaining deep domain insight into Algorithms, Data Structures, and Software Design.</p>
+  <p><strong>High School &amp; Higher Secondary Education</strong><br>
+  St. Xavier's High School, Mansa| Graduated with focus on science streams and core analytic foundations.</p>
+  <hr>
+  <!-- Two-column layout: Contact details (Left), Professional Links (Right) -->
+  <h5 style="color: red; margin-bottom: 10px;">Contact Me</h5>
+  <div class="two-column-section">
+    <div>
+      <p style="margin: 0 0 8px;"><strong>Email:</strong> <a href="mailto:bhoomi0925.becse26@chitkara.edu.in">bhoomi0925.becse26@chitkara.edu.in</a></p>
+      <p style="margin: 0 0 8px;"><strong>Phone:</strong> <a href="tel:+917719412974">7719412974</a></p>
+      <p style="margin: 0;"><strong>Address:</strong> Chitkara University, Rajpura, Punjab, India</p>
+    </div>
+    <div>
+      <p style="margin: 0 0 8px;"><strong>Quick Find:</strong> <a href="https://www.google.com/" target="_blank">Google Search</a></p>
+      <p style="margin: 0 0 8px;"><strong>Professional Network:</strong> <a href="https://www.linkedin.com/" target="_blank">Connect on LinkedIn</a></p>
+      <p style="margin: 0;"><strong>Code Repository:</strong> <a href="https://github.com" target="_blank">GitHub Profile</a></p>
+    </div>
+  </div>
 </body>
 </html>
