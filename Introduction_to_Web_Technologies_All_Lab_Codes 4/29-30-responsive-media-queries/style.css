@@ -1,0 +1,11 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; }
+header { padding: 2vw; background: #203b63; color: white; }
+nav { display: flex; gap: 1rem; padding: 1rem; background: #e8eef7; }
+nav a { color: #142b4b; }
+.layout { display: grid; grid-template-columns: 2fr 1fr; gap: 2vw; padding: 2vw; }
+article, aside { padding: 2vw; background: #f4f4f4; }
+@media (max-width: 700px) {
+    .layout { grid-template-columns: 1fr; }
+    nav { flex-direction: column; }
+}

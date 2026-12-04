@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header><h1>Student Portal</h1></header>
+    <nav><a href="#dashboard">Dashboard</a><a href="#courses">Courses</a><a href="#feedback">Feedback</a></nav>
+    <main>
+        <section id="dashboard"><h2>Welcome, Student</h2><p>View your academic information here.</p></section>
+        <section id="courses"><h2>My Courses</h2><button type="button">View Timetable</button></section>
+        <section id="feedback">
+            <h2>Feedback</h2>
+            <form id="feedbackForm">
+                <label for="message">Your feedback</label>
+                <textarea id="message" required></textarea>
+                <button type="submit">Send feedback</button>
+            </form>
+            <p id="status" role="status"></p>
+        </section>
+    </main>
+    <script>
+        document.getElementById("feedbackForm").addEventListener("submit", function(event) {
+            event.preventDefault();
+            document.getElementById("status").textContent = "Thank you for your feedback!";
+            this.reset();
+        });
+    </script>
+</body>
+</html>
