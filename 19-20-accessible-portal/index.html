@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Student Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header><img src="logo.png" alt="College logo" width="60"><h1>Student Portal</h1></header>
+    <nav aria-label="Main navigation">
+        <a href="#profile">Profile</a>
+        <a href="#support">Support</a>
+    </nav>
+    <main id="main">
+        <section id="profile">
+            <h2>Student Profile</h2>
+            <p>Update your contact information.</p>
+            <form>
+                <label for="student-name">Full name</label>
+                <input id="student-name" name="student-name" autocomplete="name" required>
+                <label for="student-email">Email address</label>
+                <input id="student-email" name="student-email" type="email" autocomplete="email" required>
+                <button type="submit">Save profile</button>
+            </form>
+        </section>
+        <section id="support"><h2>Support</h2><p>Contact support@example.edu for help.</p></section>
+    </main>
+</body>
+</html>

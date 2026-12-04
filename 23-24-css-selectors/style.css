@@ -1,0 +1,14 @@
+/* Element selector */
+p { color: #333; }
+/* Class selector */
+.intro { font-weight: bold; }
+/* ID selector */
+#main-title { color: navy; }
+/* Attribute selector */
+a[target="_blank"] { text-decoration: underline; }
+/* Combined selector */
+.profile p { line-height: 1.8; }
+/* Pseudo-class */
+.action:hover { background: navy; color: white; }
+/* Specificity example: ID wins over class and element */
+p.intro { color: darkgreen; }
