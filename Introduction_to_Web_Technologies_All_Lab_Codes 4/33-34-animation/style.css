@@ -1,7 +1,0 @@
-body { font-family: Arial, sans-serif; padding: 30px; }
-.card { width: 220px; padding: 30px; background: #e4edff; transition: transform 0.3s ease, box-shadow 0.3s ease; }
-.card:hover { transform: translateY(-8px) rotate(2deg); box-shadow: 0 8px 20px #999; }
-button { padding: 12px 20px; transition: background 0.3s ease; }
-button:hover { background: #b7d2ff; }
-.ball { width: 45px; height: 45px; margin-top: 30px; border-radius: 50%; background: teal; animation: move 2s infinite alternate ease-in-out; }
-@keyframes move { from { transform: translateX(0); } to { transform: translateX(180px); } }

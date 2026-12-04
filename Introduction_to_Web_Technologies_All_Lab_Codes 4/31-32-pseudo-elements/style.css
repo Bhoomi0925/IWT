@@ -1,8 +1,0 @@
-body { font-family: Arial, sans-serif; padding: 30px; }
-a:hover { color: crimson; }
-a:focus, input:focus { outline: 2px solid royalblue; }
-input:required { border: 2px solid orange; }
-.decorated::before { content: "★ "; color: goldenrod; }
-.decorated::after { content: " ★"; color: goldenrod; }
-.note::first-letter { font-size: 2rem; font-weight: bold; }
-.note::after { content: " — Library Team"; font-style: italic; }

@@ -1,2 +1,0 @@
-# IWT
-IWT practical
